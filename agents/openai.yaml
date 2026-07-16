@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer 粵語（香港）"
+  short_description: "將 AI 腔改成自然、地道、保留原意的香港粵語文字"
+  default_prompt: "使用 $humanizer-yue-hk 將以下文字改成自然香港粵語，保留事實、語氣和格式。"
